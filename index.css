@@ -1,0 +1,89 @@
+
+
+h3{
+    background-color: darkolivegreen;
+    border-style: solid;
+    border-color: gray;
+    border-radius: 25px;
+    padding: 15px;
+    color: black;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.container{
+    display: flex;
+    justify-content: center;    /* aligns them in the center horizontally */
+    align-items: center;    /* aligns them vertically */
+    gap: 10px;  /* spacing between boxes */
+    margin-top: 20px;
+}
+
+.a{
+    height: 10px;
+    width: 50px;
+    background-color: blue;
+    border-style: solid;
+    border-color: gray;
+    border-radius: 50px;
+    padding: 20px;
+    color: white;
+    text-align: center;
+    font-size: x-small;
+}
+
+.b{
+    height: 10px;
+    width: 50px;
+    background-color: pink;
+    border-style: solid;
+    border-color: gray;
+    border-radius: 50px;
+    padding: 20px;
+    color: black;
+    text-align: center;
+    font-size: x-small;
+
+}
+
+.c{
+    height: 10px;
+    width: 50px;
+    background-color: skyblue;
+    border-style: solid;
+    border-color: gray;
+    border-radius: 50px;
+    padding: 20px;
+    color: black;
+    text-align: center;
+    font-size: x-small;
+
+}
+
+.d{
+    height: 10px;
+    width: 50px;
+    background-color: red;
+    border-style: solid;
+    border-color: gray;
+    border-radius: 50px;
+    padding: 20px;
+    color: black;
+    text-align: center;
+    font-size: x-small;
+
+}
+
+.e{
+    height: 10px;
+    width: 50px;
+    background-color: black;
+    border-style: solid;
+    border-color: gray;
+    border-radius: 50px;
+    padding: 20px;
+    color: white;
+    text-align: center;
+    font-size: x-small;
+
+}
